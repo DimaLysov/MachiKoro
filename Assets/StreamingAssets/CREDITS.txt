@@ -1,0 +1,19 @@
+Иллюстрации карточек — OpenMoji, https://openmoji.org/
+Лицензия Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+Исходные изображения без изменений, файлы переименованы.
+https://github.com/hfg-gmuend/openmoji/tree/master/color/618x618
+
+WheatField.png — 1F33E.png
+Farm.png — 1F69C.png
+Bakery.png — 1F35E.png
+ConvenienceStore.png — 1F3EA.png
+Forest.png — 1F332.png
+TrainStation.png — 1F689.png
+ShoppingMall.png — 1F3EC.png
+AmusementPark.png — 1F3A1.png
+RadioTower.png — 1F4E1.png
+Orchard.png — 1F34E.png
+Apiary.png — 1F41D.png
+Workshop.png — 1F6E0.png
+FlowerShop.png — 1F490.png
